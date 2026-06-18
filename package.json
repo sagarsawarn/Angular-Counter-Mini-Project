@@ -1,6 +1,20 @@
 {
   "name": "angular-tut",
   "version": "0.0.0",
+  "private": true,
+  "description": "Angular Counter Project",
+  "homepage": "https://github.com/sagarsawarn/Angular-Counter-Mini-Project#readme",
+  "bugs": {
+    "url": "https://github.com/sagarsawarn/Angular-Counter-Mini-Project/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sagarsawarn/Angular-Counter-Mini-Project.git"
+  },
+  "license": "ISC",
+  "author": "Sagar",
+  "type": "commonjs",
+  "main": "index.js",
   "scripts": {
     "ng": "ng",
     "start": "ng serve",
@@ -8,8 +22,6 @@
     "watch": "ng build --watch --configuration development",
     "test": "ng test"
   },
-  "private": true,
-  "packageManager": "npm@11.13.0",
   "dependencies": {
     "@angular/common": "^22.0.0",
     "@angular/compiler": "^22.0.0",
@@ -28,5 +40,6 @@
     "prettier": "^3.8.1",
     "typescript": "~6.0.2",
     "vitest": "^4.0.8"
-  }
+  },
+  "packageManager": "npm@11.13.0"
 }

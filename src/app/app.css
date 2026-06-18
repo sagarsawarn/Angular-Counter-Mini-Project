@@ -1,0 +1,33 @@
+.btn{
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    margin: 10px;
+    cursor: pointer;
+    color: white;
+    border: 1px solid black;
+    
+    
+}
+.bg-red{
+    background-color: red;
+}
+.bg-blue{
+    background-color: blue;
+}
+.bg-green{
+    background-color: green;
+}
+.btn:hover{
+    transform: scale(1.2);
+    transition: 0.3s;
+}
+.count{
+    width: 100px;
+    background-color: grey;
+    padding: 10px;
+    font-size: 30px;
+    border-radius: 10px;
+    margin: auto;
+    margin-bottom: 20px;
+}
